@@ -1,0 +1,75 @@
+*{
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+ 
+
+}
+
+.First_Phone > div{
+  border: solid black 2px;
+  border-radius: 10%;
+  margin-bottom: 10px;
+  
+}
+.First_Phone{
+  display: flex;
+  margin-top: 10px;
+  padding-right: 10px;
+  
+  
+
+  text-align: center;
+}
+.First_Phone > div > img {
+  
+  border-radius: 20px;
+  margin-top: 10px;
+  border-radius: 30px;
+}
+.First_Phone > button{
+  width: 120px;
+  height: 40px;
+  margin-bottom: 10px;
+  background-color: aqua;
+  border: none;
+  border-radius: 20px;
+}
+.b-button:hover{
+    background-color: greenyellow;
+}
+.dark-mode:hover{
+  
+  background-color: black;
+  color: white;
+  
+}
+.light-mode:hover{
+  background-color: rgb(255, 255, 255);
+  color: rgb(0, 0, 0);
+  
+}
+.dark-mode:hover ~ body,
+    body:hover {
+      background-color: #111;
+      color: #fff;
+    }
+.light-mode:hover ~ body,
+    body:hover {
+      background-color: #ffffff;
+      color: #000000;
+    }
+    .increace_button{
+      background-color: #878080;
+      padding: 30px;
+      border: none;
+      border-radius: 50%;
+      transition: padding  0.2s ease-in-out, background-color  0.2s ease-in-out;
+
+    }
+    .increace_button:active{
+
+     padding: 20px;
+     background-color: aqua;
+    }
+    
